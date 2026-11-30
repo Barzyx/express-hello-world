@@ -39,6 +39,10 @@ app.post('/series', (req, res) => {
     res.json(['Breaking Bad', 'Stranger Things', 'La Casa de Papel'])
 })
 
+app.get('/bug', (req, res) => {
+    throw new Error('Bug simulado em produção!')
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
