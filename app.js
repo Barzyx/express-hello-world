@@ -35,6 +35,10 @@ app.get('/pokemons', (req, res) => {
     ])
 })
 
+app.post('/series', (req, res) => {
+    res.json(['Breaking Bad', 'Stranger Things', 'La Casa de Papel'])
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
