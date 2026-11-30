@@ -20,6 +20,21 @@ app.get('/tico', (req, res) => {
     res.send('teco')
 })
 
+app.get('/pokemons', (req, res) => {
+    res.json([
+        { ordem: 1, nome: 'Caterpie' },
+        { ordem: 2, nome: 'Pidgeotto' },
+        { ordem: 3, nome: 'Bulbasaur' },
+        { ordem: 4, nome: 'Krabby' },
+        { ordem: 5, nome: 'Primeape' },
+        { ordem: 6, nome: 'Muk' },
+        { ordem: 7, nome: 'Tauros' },
+        { ordem: 8, nome: 'Lapras' },
+        { ordem: 9, nome: 'Snorlax' },
+        { ordem: 10, nome: 'Heracross' }
+    ])
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
